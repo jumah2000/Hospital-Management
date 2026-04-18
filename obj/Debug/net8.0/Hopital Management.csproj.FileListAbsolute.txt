@@ -1,0 +1,14 @@
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.AssemblyInfoInputs.cache
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.AssemblyInfo.cs
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.csproj.CoreCompileInputs.cache
+C:\Users\DELL\RiderProjects\Hopital Management\bin\Debug\net8.0\Hopital Management.exe
+C:\Users\DELL\RiderProjects\Hopital Management\bin\Debug\net8.0\Hopital Management.deps.json
+C:\Users\DELL\RiderProjects\Hopital Management\bin\Debug\net8.0\Hopital Management.runtimeconfig.json
+C:\Users\DELL\RiderProjects\Hopital Management\bin\Debug\net8.0\Hopital Management.dll
+C:\Users\DELL\RiderProjects\Hopital Management\bin\Debug\net8.0\Hopital Management.pdb
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.dll
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\refint\Hopital Management.dll
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.pdb
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\Hopital Management.genruntimeconfig.cache
+C:\Users\DELL\RiderProjects\Hopital Management\obj\Debug\net8.0\ref\Hopital Management.dll
